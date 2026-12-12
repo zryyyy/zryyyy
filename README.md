@@ -21,7 +21,66 @@
   <br>
 
 <!--START_SECTION:waka-->
-🚧ing...
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-43%20hrs%2028%20mins-blue?style=flat)
+
+**I'm an Early 🐤** 
+
+```text
+🌞 Morning                363 commits         ██████████░░░░░░░░░░░░░░░   38.74 % 
+🌆 Daytime                343 commits         █████████░░░░░░░░░░░░░░░░   36.61 % 
+🌃 Evening                27 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.88 % 
+🌙 Night                  204 commits         █████░░░░░░░░░░░░░░░░░░░░   21.77 % 
+```
+📅 **I'm Most Productive on Tuesday** 
+
+```text
+Monday                   150 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.01 % 
+Tuesday                  203 commits         █████░░░░░░░░░░░░░░░░░░░░   21.66 % 
+Wednesday                133 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.19 % 
+Thursday                 135 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.41 % 
+Friday                   123 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.13 % 
+Saturday                 111 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.85 % 
+Sunday                   82 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.75 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Europe/London
+
+💬 Programming Languages: 
+No Activity Tracked This Week
+
+🔥 Editors: 
+No Activity Tracked This Week
+
+🐱‍💻 Projects: 
+No Activity Tracked This Week
+
+💻 Operating System: 
+No Activity Tracked This Week
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+No AI Coding Activity Tracked This Week
+```
+
+**I Mostly Code in TypeScript** 
+
+```text
+TypeScript               6 repos             ██████░░░░░░░░░░░░░░░░░░░   22.22 % 
+Vue                      3 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
+Python                   3 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
+Zig                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.70 % 
+Go                       1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   03.70 % 
+```
+
+
+
+
 <!--END_SECTION:waka-->
 
 </details>
